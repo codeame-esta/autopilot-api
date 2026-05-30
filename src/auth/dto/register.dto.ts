@@ -2,15 +2,15 @@ import { IsEmail, IsString, MinLength } from 'class-validator';
 
 export class RegisterDto {
   @IsEmail()
-  email: string;
+  email!: string;
 
   @IsString()
   @MinLength(8)
-  password: string;
+  password!: string;
 
   @IsString()
-  first_name: string;
+  first_name!: string;
 
   @IsString()
-  last_name: string;
+  last_name!: string;
 }
